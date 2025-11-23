@@ -1,0 +1,39 @@
+body {
+    background-color:rgb(254, 209, 188);
+}
+h1 {
+    color: rgb(255, 166, 0);
+    text-align: center;
+    background-color: aliceblue;
+    margin-left: 70px;
+    margin-right: 70px;
+    padding: 5px;
+}
+p {
+    text-align: center;
+    color: blueviolet;
+    margin-top: 40px;
+}
+table {
+    border: 2px solid green;
+    margin-left: 180px;
+    margin-right: 180px;
+}
+td {
+    border: 2px solid green;
+      padding: 8px;
+      padding-left: 55px;
+     
+}
+th {
+     border: 2px solid green;
+     background-color: rgb(173, 236, 78);
+     width: 320px;
+     padding: 8px;
+}
+footer {
+    text-align: center;
+    color: green;
+    margin-top: 20px;
+}
+
